@@ -962,3 +962,221 @@ filter: brightness(1.15) saturate(1.1);
         background-position: center, center 80%;
     }
 }
+/* =========================
+   GAME DAY RESOURCES
+========================= */
+
+.gameday-section {
+    background: #f4f6f7;
+    padding: 48px 0;
+    text-align: center;
+  }
+  
+  .gameday-heading {
+    max-width: 720px;
+    margin: 0 auto 28px;
+  }
+  
+  .gameday-heading h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    color: #002a43;
+    margin: 8px 0 12px;
+  }
+  
+  .gameday-heading p:not(.eyebrow) {
+    color: #53636d;
+    line-height: 1.7;
+    font-size: 0.95rem;
+  }
+  
+  .gameday-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+  
+  a.gameday-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid #dce3e7;
+    border-radius: 8px;
+    padding: 26px 16px;
+    color: #002a43;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                transform 0.2s ease,
+                border-color 0.2s ease;
+  }
+  
+  .gameday-card i {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+  }
+  
+  .gameday-card h3 {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.25rem;
+    color: #002a43;
+    margin: 0 0 8px;
+  }
+  
+  .gameday-card p {
+    color: #53636d;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0 0 14px;
+  }
+  
+  .gameday-card span {
+    margin-top: auto;
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+  
+  a.gameday-card:hover,
+  a.gameday-card:focus-visible {
+    background: #d5d49b;
+    border-color: #d5d49b;
+    color: #002a43;
+    transform: translateY(-3px);
+  }
+  
+  @media (max-width: 900px) {
+    .gameday-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .gameday-section {
+      padding: 32px 0;
+    }
+  
+    a.gameday-card {
+      padding: 22px 12px;
+    }
+  
+    .gameday-card h3 {
+      font-size: 1.1rem;
+    }
+  
+    .gameday-card p {
+      font-size: 0.8rem;
+    }
+  }
+  /* =========================
+   IT TAKES A VILLAGE
+========================= */
+
+.village-section {
+    background: #fff;
+    padding: 52px 0;
+    text-align: center;
+  }
+  
+  .village-heading {
+    max-width: 750px;
+    margin: 0 auto;
+  }
+  
+  .village-icon {
+    font-size: 2.2rem;
+    color: #002a43;
+    margin-bottom: 16px;
+  }
+  
+  .village-heading h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    color: #002a43;
+    margin: 8px 0 16px;
+  }
+  
+  .village-heading p:not(.eyebrow) {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: #53636d;
+  }
+  
+  .village-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 850px;
+    gap: 24px;
+    margin: 30px auto;
+  }
+  
+  .village-item {
+    padding: 12px;
+  }
+  
+  .village-item-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 14px;
+    background: #d5d49b;
+    color: #002a43;
+    border-radius: 50%;
+    font-size: 1.5rem;
+  }
+  
+  .village-item h3 {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.35rem;
+    color: #002a43;
+    margin: 0 0 8px;
+  }
+  
+  .village-item p {
+    color: #53636d;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0;
+  }
+  
+  .village-message {
+    color: #002a43;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 0 0 22px;
+  }
+  
+  @media (max-width: 600px) {
+    .village-section {
+      padding: 36px 0;
+    }
+  
+    .village-grid {
+      gap: 8px;
+      margin: 24px auto;
+    }
+  
+    .village-item {
+      padding: 8px 2px;
+    }
+  
+    .village-item-icon {
+      width: 50px;
+      height: 50px;
+      font-size: 1.2rem;
+    }
+  
+    .village-item h3 {
+      font-size: 1.1rem;
+    }
+  
+    .village-item p {
+      font-size: 0.8rem;
+    }
+  }
+  #get-involved {
+    scroll-margin-top: 140px;
+  }
